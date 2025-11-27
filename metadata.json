@@ -1,0 +1,5 @@
+{
+  "name": "Social Auto Poster",
+  "description": "A full-stack style React application for scheduling and automatically posting content to Facebook and Instagram via the Graph API.",
+  "requestFramePermissions": []
+}
